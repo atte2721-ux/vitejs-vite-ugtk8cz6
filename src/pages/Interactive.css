@@ -1,0 +1,87 @@
+/* Shared interactive styles for Interview and Skill Tests */
+
+/* Category page */
+.iv-page{display:flex;flex-direction:column;gap:var(--sp-6)}
+.iv-cat-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:var(--sp-4)}
+.iv-cat-card{display:flex;flex-direction:column;gap:var(--sp-2);padding:var(--sp-6);background:var(--surface);border:1px solid var(--border);border-radius:var(--r-lg);box-shadow:var(--shadow-sm);cursor:pointer;text-align:left;color:inherit;transition:all var(--motion-duration) var(--motion-easing)}
+.iv-cat-card:hover{transform:translateY(-3px);box-shadow:var(--shadow-lg);border-color:var(--primary)}
+.iv-cat-icon{font-size:40px}
+.iv-cat-label{font-size:var(--fs-lg);font-weight:700;color:var(--text-h)}
+.iv-cat-desc{font-size:var(--fs-sm);color:var(--text-muted);line-height:1.5}
+.iv-cat-count{font-size:var(--fs-xs);color:var(--primary);font-weight:600;margin-top:var(--sp-2)}
+
+/* Badges */
+.iv-badges h3{font-size:var(--fs-base);font-weight:700;margin-bottom:var(--sp-3)}
+.iv-badge-row{display:flex;flex-wrap:wrap;gap:var(--sp-2)}
+
+/* History */
+.iv-history h3{font-size:var(--fs-lg);font-weight:700;margin-bottom:var(--sp-3)}
+.iv-history-list{list-style:none;display:flex;flex-direction:column;gap:var(--sp-2)}
+.iv-history-item{display:flex;align-items:center;gap:var(--sp-4);background:var(--surface);border:1px solid var(--border);border-radius:var(--r-md);padding:var(--sp-3) var(--sp-4);box-shadow:var(--shadow-sm)}
+.iv-history-info{flex:1;display:flex;align-items:center;gap:var(--sp-3);flex-wrap:wrap}
+.iv-history-info span{font-size:var(--fs-sm);color:var(--text-muted)}
+.iv-history-date{font-size:var(--fs-xs);color:var(--text-muted);white-space:nowrap}
+
+/* Session */
+.iv-session{display:flex;flex-direction:column;gap:var(--sp-5);max-width:760px;margin:0 auto}
+.iv-session-head{display:flex;align-items:center;gap:var(--sp-3);justify-content:space-between;flex-wrap:wrap}
+.iv-progress-text{font-size:var(--fs-sm);font-weight:600;color:var(--text-h)}
+
+/* Question box */
+.iv-question-box{background:var(--surface);border:1px solid var(--border);border-left:4px solid var(--primary);border-radius:var(--r-lg);padding:var(--sp-6);box-shadow:var(--shadow-sm)}
+.iv-q-label{font-size:var(--fs-xs);font-weight:700;text-transform:uppercase;letter-spacing:1px;color:var(--primary)}
+.iv-q-text{font-size:var(--fs-xl);font-weight:700;color:var(--text-h);margin-top:var(--sp-2);line-height:1.4}
+
+/* Options */
+.iv-options{display:flex;flex-direction:column;gap:var(--sp-3)}
+.iv-option{display:flex;align-items:center;gap:var(--sp-3);padding:var(--sp-4);background:var(--surface);border:1px solid var(--border-strong);border-radius:var(--r-md);cursor:pointer;text-align:left;color:var(--text-h);font-size:var(--fs-sm);transition:all var(--motion-duration) var(--motion-easing)}
+.iv-option:hover:not(:disabled){border-color:var(--primary);background:var(--primary-soft)}
+.iv-option:disabled{cursor:default}
+.iv-option.selected{border-color:var(--primary);background:var(--primary-soft)}
+.iv-option.correct{border-color:var(--success);background:var(--success-soft)}
+.iv-option.incorrect{border-color:var(--error);background:var(--error-soft)}
+.iv-option-letter{display:inline-flex;align-items:center;justify-content:center;width:32px;height:32px;background:var(--surface-2);border-radius:var(--r-full);font-weight:700;flex-shrink:0}
+.iv-option.correct .iv-option-letter{background:var(--success);color:#fff}
+.iv-option.incorrect .iv-option-letter{background:var(--error);color:#fff}
+.iv-option-text{flex:1}
+.iv-option-mark{font-size:var(--fs-lg);font-weight:700}
+.iv-option.correct .iv-option-mark{color:var(--success)}
+.iv-option.incorrect .iv-option-mark{color:var(--error)}
+.iv-session-actions{display:flex;justify-content:space-between;gap:var(--sp-3)}
+
+/* Feedback */
+.iv-feedback-box{background:var(--surface);border:1px solid var(--border);border-radius:var(--r-lg);padding:var(--sp-6);box-shadow:var(--shadow-sm);display:flex;flex-direction:column;gap:var(--sp-3)}
+.iv-feedback-head{display:flex;justify-content:space-between;align-items:center}
+.iv-feedback-head h3{font-size:var(--fs-lg);font-weight:700}
+.iv-feedback-text{font-size:var(--fs-sm);color:var(--text);line-height:1.6}
+.iv-tips h4{font-size:var(--fs-sm);font-weight:700;margin-bottom:var(--sp-2)}
+.iv-tips ul{list-style:disc;margin-left:var(--sp-5);font-size:var(--fs-sm);color:var(--text);line-height:1.7}
+
+/* Results */
+.iv-results{display:flex;flex-direction:column;gap:var(--sp-6)}
+.iv-score-banner{display:flex;align-items:center;gap:var(--sp-6);background:var(--surface);border:1px solid var(--border);border-radius:var(--r-lg);padding:var(--sp-8);box-shadow:var(--shadow-sm)}
+.iv-score-circle{width:120px;height:120px;border-radius:50%;display:flex;align-items:center;justify-content:center;position:relative;flex-shrink:0}
+.iv-score-circle::after{content:"";position:absolute;inset:12px;background:var(--surface);border-radius:50%}
+.iv-score-circle span{position:relative;z-index:1;font-size:var(--fs-2xl);font-weight:800;color:var(--text-h)}
+.iv-score-info h2{font-size:var(--fs-xl);font-weight:700;margin-bottom:var(--sp-2)}
+.iv-score-info p{font-size:var(--fs-sm);color:var(--text-muted);margin-bottom:var(--sp-4);max-width:480px}
+
+/* Review */
+.iv-review-list h3{font-size:var(--fs-lg);font-weight:700;margin-bottom:var(--sp-3)}
+.iv-review-card{background:var(--surface);border:1px solid var(--border);border-radius:var(--r-lg);padding:var(--sp-5);box-shadow:var(--shadow-sm);margin-bottom:var(--sp-3)}
+.iv-review-head{display:flex;justify-content:space-between;align-items:center;margin-bottom:var(--sp-3)}
+.iv-review-num{display:inline-flex;align-items:center;justify-content:center;width:28px;height:28px;background:var(--primary);color:#fff;border-radius:var(--r-full);font-size:var(--fs-xs);font-weight:700}
+.iv-review-q{font-size:var(--fs-base);font-weight:600;color:var(--text-h);margin-bottom:var(--sp-3)}
+.iv-review-ans,.iv-review-fb{margin-bottom:var(--sp-3)}
+.iv-review-label{display:block;font-size:var(--fs-xs);font-weight:700;text-transform:uppercase;letter-spacing:.5px;color:var(--text-muted);margin-bottom:var(--sp-1)}
+.iv-review-ans p,.iv-review-fb p{font-size:var(--fs-sm);color:var(--text);line-height:1.6}
+
+/* Responsive */
+@media (max-width:1024px){
+  .iv-cat-grid{grid-template-columns:repeat(2,1fr)}
+}
+@media (max-width:640px){
+  .iv-cat-grid{grid-template-columns:1fr}
+  .iv-score-banner{flex-direction:column;text-align:center}
+  .iv-history-item{flex-wrap:wrap}
+}

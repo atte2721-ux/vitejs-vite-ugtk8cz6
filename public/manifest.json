@@ -1,0 +1,16 @@
+{
+  "name": "CareerLaunch AI",
+  "short_name": "CareerLaunch",
+  "description": "AI-powered career toolkit: resume builder, cover letters, job search, interview practice, and skill tests.",
+  "start_url": "/",
+  "display": "standalone",
+  "orientation": "portrait-primary",
+  "background_color": "#f5f7fa",
+  "theme_color": "#1d57d4",
+  "id": "ai.careerlaunch.app",
+  "categories": ["productivity", "business", "education"],
+  "lang": "en",
+  "icons": [
+    { "src": "/icons/icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any maskable" }
+  ]
+}

@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#2563eb"/>
+      <stop offset="100%" stop-color="#1e40af"/>
+    </linearGradient>
+  </defs>
+  <rect width="512" height="512" rx="112" fill="url(#bg)"/>
+  <g transform="translate(256,256)">
+    <path d="M0-130 C36-130 64-92 64-46 C64 0 46 38 0 74 C-46 38 -64 0 -64-46 C-64-92 -36-130 0-130 Z" fill="#fff" opacity="0.95"/>
+    <ellipse cx="0" cy="-46" rx="20" ry="28" fill="#1e40af"/>
+    <path d="M-64 6 L-92 44 L-56 36 Z" fill="#fbbf24"/>
+    <path d="M64 6 L92 44 L56 36 Z" fill="#fbbf24"/>
+    <path d="M-28 64 L0 112 L28 64 Z" fill="#f97316"/>
+    <path d="M-14 64 L0 92 L14 64 Z" fill="#fbbf24"/>
+  </g>
+  <text x="256" y="464" text-anchor="middle" fill="#fff" font-family="Arial,sans-serif" font-size="44" font-weight="700" opacity="0.9">CL</text>
+</svg>

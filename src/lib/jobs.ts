@@ -1,0 +1,33 @@
+export type Job = { id: string; title: string; company: string; location: string; salary: string; salaryMin: number; jobType: "Full-time" | "Part-time" | "Contract" | "Remote" | "Internship"; description: string; tags: string[]; posted: string; };
+
+export const JOB_LISTINGS: Job[] = [
+  { id: "j1", title: "Senior Frontend Developer", company: "TechFlow Inc.", location: "San Francisco, CA", salary: "$120k - $160k", salaryMin: 120000, jobType: "Full-time", description: "Build performant web apps with React and TypeScript. Lead frontend architecture and mentor junior developers.", tags: ["React","TypeScript","CSS","Leadership"], posted: "2 days ago" },
+  { id: "j2", title: "Product Manager", company: "InnovateLab", location: "New York, NY", salary: "$110k - $140k", salaryMin: 110000, jobType: "Full-time", description: "Own product roadmap, collaborate with engineering and design, and ship features that users love.", tags: ["Product Strategy","Analytics","Agile"], posted: "1 day ago" },
+  { id: "j3", title: "UX Designer", company: "DesignHub", location: "Remote", salary: "$90k - $115k", salaryMin: 90000, jobType: "Remote", description: "Design intuitive interfaces, conduct user research, and create polished prototypes in Figma.", tags: ["Figma","User Research","Prototyping"], posted: "3 days ago" },
+  { id: "j4", title: "Data Analyst", company: "DataWorks", location: "Austin, TX", salary: "$75k - $95k", salaryMin: 75000, jobType: "Full-time", description: "Turn data into insights using SQL, Tableau, and Python to support business decisions.", tags: ["SQL","Tableau","Python","Excel"], posted: "5 days ago" },
+  { id: "j5", title: "Marketing Specialist", company: "GrowthCo", location: "Chicago, IL", salary: "$60k - $80k", salaryMin: 60000, jobType: "Full-time", description: "Run digital marketing campaigns, manage social media, and analyze campaign performance.", tags: ["SEO","Social Media","Google Analytics"], posted: "1 week ago" },
+  { id: "j6", title: "Backend Engineer", company: "CloudSystems", location: "Remote", salary: "$130k - $170k", salaryMin: 130000, jobType: "Remote", description: "Design and build scalable APIs and microservices using Node.js and AWS.", tags: ["Node.js","AWS","Microservices","SQL"], posted: "4 days ago" },
+  { id: "j7", title: "Customer Success Manager", company: "SupportPro", location: "Boston, MA", salary: "$70k - $90k", salaryMin: 70000, jobType: "Full-time", description: "Help customers succeed, reduce churn, and grow accounts through excellent service.", tags: ["CRM","Account Management","Communication"], posted: "6 days ago" },
+  { id: "j8", title: "Junior Software Developer", company: "StartupX", location: "Remote", salary: "$55k - $75k", salaryMin: 55000, jobType: "Remote", description: "Great entry-level role. Learn from senior developers, build features, and grow fast.", tags: ["JavaScript","React","Learning"], posted: "2 days ago" },
+  { id: "j9", title: "Sales Representative", company: "SalesForce Co", location: "Miami, FL", salary: "$50k - $70k + commission", salaryMin: 50000, jobType: "Full-time", description: "Generate leads, close deals, and build lasting client relationships.", tags: ["Sales","CRM","Negotiation"], posted: "3 days ago" },
+  { id: "j10", title: "Content Writer", company: "MediaGroup", location: "Remote", salary: "$45k - $60k", salaryMin: 45000, jobType: "Part-time", description: "Write engaging blog posts, articles, and marketing copy for diverse audiences.", tags: ["Writing","SEO","Content Strategy"], posted: "1 week ago" },
+  { id: "j11", title: "DevOps Engineer", company: "InfraOps", location: "Seattle, WA", salary: "$140k - $180k", salaryMin: 140000, jobType: "Full-time", description: "Manage CI/CD pipelines, infrastructure as code, and cloud deployments.", tags: ["Docker","Kubernetes","AWS","CI/CD"], posted: "2 days ago" },
+  { id: "j12", title: "Graphic Designer", company: "CreativeStudio", location: "Los Angeles, CA", salary: "$55k - $75k", salaryMin: 55000, jobType: "Contract", description: "Create visual concepts, brand assets, and marketing materials for clients.", tags: ["Adobe Suite","Illustration","Branding"], posted: "5 days ago" },
+  { id: "j13", title: "Business Analyst", company: "ConsultCorp", location: "Remote", salary: "$85k - $110k", salaryMin: 85000, jobType: "Remote", description: "Analyze business processes, gather requirements, and recommend improvements.", tags: ["Requirements","Process Analysis","Stakeholder Management"], posted: "4 days ago" },
+  { id: "j14", title: "Mobile App Developer", company: "AppWorld", location: "Denver, CO", salary: "$100k - $130k", salaryMin: 100000, jobType: "Full-time", description: "Build cross-platform mobile apps with React Native for iOS and Android.", tags: ["React Native","iOS","Android","JavaScript"], posted: "3 days ago" },
+  { id: "j15", title: "HR Coordinator", company: "PeopleFirst", location: "Atlanta, GA", salary: "$45k - $60k", salaryMin: 45000, jobType: "Full-time", description: "Support recruitment, onboarding, and employee engagement programs.", tags: ["HR","Recruitment","Onboarding"], posted: "1 week ago" },
+  { id: "j16", title: "Full Stack Developer Intern", company: "TechFlow Inc.", location: "San Francisco, CA", salary: "$25/hr", salaryMin: 25000, jobType: "Internship", description: "Learn full stack development working alongside experienced engineers.", tags: ["React","Node.js","Learning"], posted: "1 day ago" },
+  { id: "j17", title: "Financial Analyst", company: "MoneyWise", location: "New York, NY", salary: "$80k - $105k", salaryMin: 80000, jobType: "Full-time", description: "Build financial models, analyze data, and support investment decisions.", tags: ["Excel","Financial Modeling","Analysis"], posted: "6 days ago" },
+  { id: "j18", title: "Technical Writer", company: "DocuTech", location: "Remote", salary: "$70k - $90k", salaryMin: 70000, jobType: "Remote", description: "Write clear documentation, API guides, and tutorials for technical products.", tags: ["Technical Writing","Documentation","API"], posted: "4 days ago" },
+];
+
+export function searchJobs(keyword: string, location: string, salaryMin: number, jobType: string): Job[] {
+  const kw = keyword.trim().toLowerCase(); const loc = location.trim().toLowerCase();
+  return JOB_LISTINGS.filter(j => {
+    if (kw) { const hay = `${j.title} ${j.company} ${j.description} ${j.tags.join(" ")}`.toLowerCase(); if (!hay.includes(kw)) return false; }
+    if (loc && !j.location.toLowerCase().includes(loc)) return false;
+    if (salaryMin > 0 && j.salaryMin < salaryMin) return false;
+    if (jobType && jobType !== "All" && j.jobType !== jobType) return false;
+    return true;
+  });
+}

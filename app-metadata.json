@@ -1,0 +1,22 @@
+{
+  "app": {
+    "name": "CareerLaunch AI",
+    "packageName": "ai.careerlaunch.app",
+    "versionCode": 1,
+    "versionName": "1.0.0",
+    "minSdkVersion": 23,
+    "targetSdkVersion": 34,
+    "compileSdkVersion": 34
+  },
+  "store": {
+    "title": "CareerLaunch AI — Resume Builder & Interview Practice",
+    "shortDescription": "AI resume builder, cover letters, job search, interview practice, and skill tests. Works offline.",
+    "fullDescription": "CareerLaunch AI is your all-in-one career toolkit powered by AI. Build professional, ATS-optimized resumes with AI-generated summaries and bullet point rewriting. Create personalized cover letters in seconds. Search curated job listings, save favorites, and track your applications. Practice mock interviews with AI feedback and scoring. Test your skills across 8 categories and earn achievement badges.\n\nAll features work offline — no account, no internet connection, and no data collection required. Your data stays on your device.\n\nKey Features:\n- AI Resume Builder with ATS optimization\n- AI Cover Letter Generator\n- Job Search with application tracking\n- Mock Interview Practice with AI feedback\n- Skill Tests with 8 categories and badges\n- Learning Center with career guides\n- PDF export for resumes and cover letters\n- Dark mode support\n- Multi-language: English, Spanish, Hindi\n- 100% offline — no account needed\n- Privacy-first — no data collection",
+    "category": "Productivity",
+    "contentRating": "Everyone",
+    "targetAudience": "all",
+    "privacyPolicyUrl": "https://careerlaunch.ai/privacy",
+    "supportEmail": "support@careerlaunch.ai",
+    "website": "https://careerlaunch.ai"
+  }
+}
